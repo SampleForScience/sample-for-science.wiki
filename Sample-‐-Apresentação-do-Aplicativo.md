@@ -6,7 +6,7 @@ Na primeira página do aplicativo o usuário tem a opção de fazer o login pelo
 
 
 
-Dashboard
+## Dashboard
 Dashboard:
 
 Visualização da página dashboard com as tabs abertas.
@@ -17,7 +17,7 @@ Registration.
 
 
 
-Registration
+## Registration
 Registration:
 
 
