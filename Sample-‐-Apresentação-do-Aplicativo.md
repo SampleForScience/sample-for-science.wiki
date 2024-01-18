@@ -7,7 +7,6 @@ Na primeira página do aplicativo o usuário tem a opção de fazer o login pelo
 
 
 ## Dashboard
-Dashboard:
 
 Visualização da página dashboard com as tabs abertas.
 
@@ -18,8 +17,6 @@ Registration.
 
 
 ## Registration
-Registration:
-
 
 Na página registration o usuário terá outras informações para
 completar para identificá-lo melhor, sua instituição, departamento,
@@ -30,8 +27,7 @@ que fica no canto superior direito.
 
 
 
-Dashboard
-Dashboard:
+## Dashboard
 
 Ao clicar na aba My Samples o usuário acessa uma lista com todas
 suas amostras cadastradas e um menu inferior em cada amostra que
@@ -46,8 +42,7 @@ Visualização: Página com as informações completas da amostra.
 
 
 
-Update Sample
-Update Sample:
+## Update Sample
 
 O usuário será direcionado para essa seção ao clicar no ícone do
 lápis no menu inferior da sua lista de amostras.
@@ -59,8 +54,7 @@ são parecidas.
 
 
 
-Sample
-Sample:
+## Sample
 
 O usuário será direcionado para essa seção ao clicar no ícone do
 bloco de notas no menu inferior da sua lista de amostras.
@@ -70,8 +64,9 @@ No final da página consta o nome e email do provedor da amostra.
 
 
 
-Dashboard
-Favorite Samples:
+## Dashboard
+
+**Favorite Samples**:
 Voltando ao dashboard ao clicar em Favorite Samples o usuário terá
 todas as amostras que ele favoritou mostrando o código, fórmula
 química e a data que a amostra foi registrada.
@@ -80,29 +75,27 @@ amostra, desfavoritar a amostra, ou visualizar todas as informações
 da amostra cadastrada.
 
 
+**Favorite Samples**
 
-Favorite Samples
-
-Sample:
+_Sample_:
 Ao clicar no ícone do bloco de notas no menu inferior o usuário será
 levado para uma seção com todas as informações, os dados de quem
 registrou a amostra e um botão onde ele poderá ver as informações
 do provedor.
 
-Sample Provider:
+_Sample Provider_:
 Essa página contém os dados do provedor da amostra e no final da
 página possuem os botões de entrar em contato com o provedor e
 outro botão para favoritar esse provedor a sua lista de favorite
 providers.
 
-Contact Provider:
+_Contact Provider_:
 Ao clicar no botão contact provider o usuário será direcionado a um
 chat com o provedor da amostra.
 
 
 
-Dashboard
-Dashboard:
+## Dashboard
 
 Voltando ao dashboard ao clicar em Favorite Providers o usuário
 terá uma lista de todos os provedores de amostras que ele marcou
@@ -114,30 +107,30 @@ Sample Provider que foi explicada no slide 11.
 
 
 
-Drawer
-Drawer:
+## Drawer
+
 No menu superior esquerdo temos o botão drawer que abre um
 menu lateral com todas as seções do aplicativo:
-Dashboard:
-Provide Sample:
-Search:
-Message:
-Perfil:
-About:
+_Dashboard_:
+_Provide Sample_:
+_Search_:
+_Message_:
+_Perfil_:
+_About_:
 
 
 
-Provide Sample
-Provide Sample:
+## Provide Sample
+
 Essa seção conta com 5 abas:
-Basics, Results, Suggestions, Hazard, Status.
+**Basics**, **Results**, **Suggestions**, **Hazard**, **Status**.
 
 O usuário pode trocar de aba clicando em cima da aba desejada ou
 navegar pelos botões Back e Next na parte inferior da página.
 
 
 
-Basic Information:
+**Basic Information**:
 Aqui o usuário irá adicionar as informações
 Quantidade de amostras
 Código para amostra
@@ -151,7 +144,7 @@ registrar qual a morfologia da amostra.
 
 
 
-Previous Results:
+**Previous Results**:
 Aqui o usuário irá adicionar as informações de resultados prévios a
 partir das medidas feitas na amostra e o DOI associado a essa
 amostra.
@@ -159,20 +152,20 @@ Além de adicionar uma imagem que será associada a essa amostra.
 
 
 
-Suggestion:
+**Suggestion**:
 Aqui o usuário irá adicionar sugestões para novas medidas que
 outros usuários possam realizar.
 
 
 
-Hazard:
+**Hazard**:
 Nessa página o usuário precisa avisar se a amostra é radioativa ou
 depende de animais (ou produtos relacionados a animais) para ser
 sintetizada.
 
 
 
-Publication Status:
+**Publication Status**:
 Essa página o usuário deixará sua amostra pública ou privada. Caso
 ele marque privada somente ele poderá visualizar essa amostra e
 não aparecerá na página Search.
@@ -182,8 +175,8 @@ clicar todas as informações preenchidas vão para o banco de dados.
 
 
 
-Search
-Search:
+## Search
+
 Na página search o usuário terá uma caixa de texto onde ele
 consegue procurar por todas as amostras que foram adicionadas na
 plataforma e logo abaixo temos um mural onde aparecem todas as
@@ -197,8 +190,8 @@ da lista do mural.
 
 
 
-Messages
-Messages:
+## Messages
+
 Na página de mensagens aparecem todos os usuários que o usuário
 já estabeleceu algum contato com o nome seguido entre parênteses
 o email. Ao clicar em algum dos usuários a página será redirecionada
@@ -206,8 +199,8 @@ para o chat que foi explicado no slide 13.
 
 
 
-About
-About:
+## About
+
 O último item do menu drawer é o About onde mostra um pop-up
 com as informações da versão do aplicativo, um link para o site
 https://sampleforscience.org/ e o botão View License leva a uma
