@@ -1,6 +1,4 @@
 
-# Sample - Apresentação do Aplicativo
-
 ## Login
 Página Inicial:
 
