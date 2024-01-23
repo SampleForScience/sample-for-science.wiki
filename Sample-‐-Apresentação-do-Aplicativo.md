@@ -110,6 +110,7 @@ Ao clicar no ícone do bloco de notas no menu inferior o usuário será
 levado para uma seção com todas as informações, os dados de quem
 registrou a amostra e um botão onde ele poderá ver as informações
 do provedor.
+
 <img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/4132b92a-996c-489f-b515-fe59cb5a0576" alt="Sample"  width="300px">
 
 
@@ -118,6 +119,7 @@ Essa página contém os dados do provedor da amostra e no final da
 página possuem os botões de entrar em contato com o provedor e
 outro botão para favoritar esse provedor a sua lista de favorite
 providers.
+
 <img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/340846a5-e810-47a2-8db7-12963e39a7fc" alt="Sample Provider"  width="300px">
 
 
@@ -132,6 +134,7 @@ Voltando ao dashboard ao clicar em Favorite Providers o usuário
 terá uma lista de todos os provedores de amostras que ele marcou
 como favorito e poderá acessar toda as informações registradas pelo
 provedor.
+
 <img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/2f59d11b-6f12-475b-aadc-107ada03471e" alt="Dashboard"  width="300px">
 
 
@@ -183,7 +186,8 @@ registrar qual a morfologia da amostra.
 
 
 **Previous Results**:
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/dce325e8-15da-49a6-8f6c-b51322d07954"  width="300px">
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/dce325e8-15da-49a6-8f6c-b51322d07954" alt="Previous Result"  width="300px">
 
 Aqui o usuário irá adicionar as informações de resultados prévios a
 partir das medidas feitas na amostra e o DOI associado a essa
@@ -192,14 +196,21 @@ Além de adicionar uma imagem que será associada a essa amostra.
 
 
 
+
+
 **Suggestion**:
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/dc076f56-7e2f-42ed-b394-f66553858d5b"  width="300px">
+
+
 Aqui o usuário irá adicionar sugestões para novas medidas que
 outros usuários possam realizar.
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/dc076f56-7e2f-42ed-b394-f66553858d5b"  width="300px">
+
 
 
 
 **Hazard**:
+
 <img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/e539ca55-1cb5-407d-a2d9-fb0155bc79b5"  width="300px">
 
 Nessa página o usuário precisa avisar se a amostra é radioativa ou
@@ -209,10 +220,13 @@ sintetizada.
 
 
 **Publication Status**:
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/226412a8-1094-4181-9508-ae77d4b561b5"  width="300px">
+
 Essa página o usuário deixará sua amostra pública ou privada. Caso
 ele marque privada somente ele poderá visualizar essa amostra e
 não aparecerá na página Search.
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/226412a8-1094-4181-9508-ae77d4b561b5"  width="300px">
+
 
 
 No final da página o botão Next se transforma em Add Sample e ao
@@ -221,6 +235,8 @@ clicar todas as informações preenchidas vão para o banco de dados.
 
 
 ## Search
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/301a0e2e-dd24-4a4c-a961-6c73b09470d8"  width="300px">
 
 Na página search o usuário terá uma caixa de texto onde ele
 consegue procurar por todas as amostras que foram adicionadas na
@@ -232,27 +248,31 @@ botões para favoritar amostra, provedor e para ver as informações
 completas.
 As amostras ou provedores na lista dos favoritos aparecem no topo
 da lista do mural.
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/301a0e2e-dd24-4a4c-a961-6c73b09470d8"  width="300px">
+
 
 
 ## Messages
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/1a80e427-8b2f-4e39-8833-86c582c768f7"  width="300px">
 
 Na página de mensagens aparecem todos os usuários que o usuário
 já estabeleceu algum contato com o nome seguido entre parênteses
 o email. Ao clicar em algum dos usuários a página será redirecionada
 para o chat.
 
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/1a80e427-8b2f-4e39-8833-86c582c768f7"  width="300px">
+
 
 
 ## About
+
+<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/a2730879-b0ab-42b3-b6f9-453aaf16b427"  width="300px">
 
 O último item do menu drawer é o About onde mostra um pop-up
 com as informações da versão do aplicativo, um link para o site
 https://sampleforscience.org/ e o botão View License leva a uma
 página com todas as licenças que foram usadas para construção do
 aplicativo.
-<img src="https://github.com/SampleForScience/sample-for-science/assets/124419150/a2730879-b0ab-42b3-b6f9-453aaf16b427"  width="300px">
+
 
 
 
