@@ -13,9 +13,9 @@ O processo de intercâmbio geralmente envolve as seguintes etapas:
 O transporte das amostras é uma etapa importante do intercâmbio. As amostras devem ser embaladas de forma segura para evitar danos. O tipo de embalagem a ser usado depende do tipo de amostra. Por exemplo, amostras biológicas devem ser embaladas em recipientes herméticos para evitar a contaminação.
 Além das etapas mencionadas acima, o intercâmbio de amostras científicas também pode envolver os seguintes procedimentos:
 
-•	Autorização: Em alguns casos, pode ser necessário obter autorização da instituição detentora da amostra para realizar o intercâmbio.
-•	Inspeção: A amostra pode ser inspecionada por autoridades governamentais ou outras organizações antes de ser enviada.
-•	Custos: Os custos associados, como transporte e armazenamento, podem ser compartilhados entre as instituições envolvidas.
+	* Autorização: Em alguns casos, pode ser necessário obter autorização da instituição detentora da amostra para realizar o intercâmbio.
+* 	Inspeção: A amostra pode ser inspecionada por autoridades governamentais ou outras organizações antes de ser enviada.
+* 	Custos: Os custos associados, como transporte e armazenamento, podem ser compartilhados entre as instituições envolvidas.
 
 Algumas das principais vantagens do intercâmbio de amostras científicas incluem:
 
