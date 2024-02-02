@@ -1,4 +1,4 @@
-1.	O PROBLEMA
+# 1.	O PROBLEMA
 
 No campo da física, química, engenharia de materiais, os pesquisadores produzem farta de gama de amostras para testes nas mais diversas aplicações. Tendo em vista que podem ser extraídas diversas propriedades de um mesmo material (demandando maior infraestrutura). 
 Assim, o intercâmbio de amostras científicas é uma prática comum na comunidade científica, pois permite que pesquisadores de diferentes instituições compartilhem dados e materiais para fins de pesquisa. 
@@ -34,7 +34,7 @@ Aqui estão algumas práticas específicas que podem ser usadas para promover a 
 
 Por fim, o intercâmbio de amostras científicas é uma prática que pode beneficiar a ciência de diversas maneiras. Essa prática é importante para o avanço do conhecimento científico e para a colaboração entre pesquisadores de diferentes instituições ou países.
 
-2.	A SOLUÇÃO: SAMPLE FOR SCIENCE
+# 2.	A SOLUÇÃO: SAMPLE FOR SCIENCE
 
 O Sample foi projetado para facilitar a troca contínua de amostras científicas entre dois atores principais: fornecedores e solicitantes de amostras. Os principais recursos e características do aplicativo incluem:
 
