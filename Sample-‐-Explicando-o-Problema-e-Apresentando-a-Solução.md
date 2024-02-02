@@ -4,11 +4,11 @@ No campo da física, química, engenharia de materiais, os pesquisadores produze
 Assim, o intercâmbio de amostras científicas é uma prática comum na comunidade científica, pois permite que pesquisadores de diferentes instituições compartilhem dados e materiais para fins de pesquisa. 
 O processo de intercâmbio geralmente envolve as seguintes etapas:
 
-•	* Identificação das amostras: Os pesquisadores interessados em trocar amostras devem primeiro identificar as amostras que desejam compartilhar. As amostras podem ser de qualquer tipo, desde materiais biológicos a minerais e fósseis.
-* •	Negociação das condições: Uma vez identificadas as amostras, os pesquisadores devem negociar as condições do intercâmbio. Isso inclui questões como o tipo de amostra, a quantidade de amostra, o prazo para o envio e a forma de transporte.
-* •	Envio das amostras: As amostras são então enviadas para a instituição receptora. O transporte das amostras deve ser feito com cuidado para evitar danos.
-* •	Recebimento das amostras: A instituição receptora deve verificar as amostras recebidas para garantir que estejam intactas.
-* •	Uso das amostras: As amostras recebidas podem ser usadas para fins de pesquisa, como análise, experimentação ou exposição.
+*       Identificação das amostras: Os pesquisadores interessados em trocar amostras devem primeiro identificar as amostras que desejam compartilhar. As amostras podem ser de qualquer tipo, desde materiais biológicos a minerais e fósseis.
+* 	Negociação das condições: Uma vez identificadas as amostras, os pesquisadores devem negociar as condições do intercâmbio. Isso inclui questões como o tipo de amostra, a quantidade de amostra, o prazo para o envio e a forma de transporte.
+* 	Envio das amostras: As amostras são então enviadas para a instituição receptora. O transporte das amostras deve ser feito com cuidado para evitar danos.
+* 	Recebimento das amostras: A instituição receptora deve verificar as amostras recebidas para garantir que estejam intactas.
+* 	Uso das amostras: As amostras recebidas podem ser usadas para fins de pesquisa, como análise, experimentação ou exposição.
 
 O transporte das amostras é uma etapa importante do intercâmbio. As amostras devem ser embaladas de forma segura para evitar danos. O tipo de embalagem a ser usado depende do tipo de amostra. Por exemplo, amostras biológicas devem ser embaladas em recipientes herméticos para evitar a contaminação.
 Além das etapas mencionadas acima, o intercâmbio de amostras científicas também pode envolver os seguintes procedimentos:
