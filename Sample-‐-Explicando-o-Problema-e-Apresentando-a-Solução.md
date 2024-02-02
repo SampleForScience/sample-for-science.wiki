@@ -2,7 +2,7 @@
 
 No campo da física, química, engenharia de materiais, os pesquisadores produzem farta de gama de amostras para testes nas mais diversas aplicações. Tendo em vista que podem ser extraídas diversas propriedades de um mesmo material (demandando maior infraestrutura). 
 Assim, o intercâmbio de amostras científicas é uma prática comum na comunidade científica, pois permite que pesquisadores de diferentes instituições compartilhem dados e materiais para fins de pesquisa. 
-O processo de intercâmbio geralmente envolve as seguintes etapas:
+O processo de intercâmbio geralmente envolve as seguintes etapas:<br>
 
        * Identificação das amostras: Os pesquisadores interessados em trocar amostras devem primeiro identificar as amostras que desejam compartilhar. As amostras podem ser de qualquer tipo, desde materiais biológicos a minerais e fósseis.
 * 	Negociação das condições: Uma vez identificadas as amostras, os pesquisadores devem negociar as condições do intercâmbio. Isso inclui questões como o tipo de amostra, a quantidade de amostra, o prazo para o envio e a forma de transporte.
