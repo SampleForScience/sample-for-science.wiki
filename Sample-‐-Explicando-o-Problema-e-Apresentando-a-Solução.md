@@ -26,11 +26,11 @@ Algumas das principais vantagens do intercâmbio de amostras científicas inclue
 Ao tomar essas medidas, podemos ajudar a garantir que o intercâmbio de amostras científicas continue a ser uma força vital para a pesquisa científica, sem prejudicar o meio ambiente.
 Aqui estão algumas práticas específicas que podem ser usadas para promover a sustentabilidade no intercâmbio de amostras científicas:
 
-* Use materiais de embalagem reciclados ou biodegradáveis.
-* Consolide as remessas para reduzir o número de envios.
-* Escolha métodos de envio com menor emissão de carbono.
-* Ofereça treinamento para cientistas sobre práticas de envio sustentáveis.
-* Desenvolva e implemente políticas de sustentabilidade para o intercâmbio de amostras.
+* Usar materiais de embalagem reciclados ou biodegradáveis.
+* Consolidar as remessas para reduzir o número de envios.
+* Escolher métodos de envio com menor emissão de carbono.
+* Oferecer treinamento para cientistas sobre práticas de envio sustentáveis.
+* Desenvolver e implementar políticas de sustentabilidade para o intercâmbio de amostras.
 
 Por fim, o intercâmbio de amostras científicas é uma prática que pode beneficiar a ciência de diversas maneiras. Essa prática é importante para o avanço do conhecimento científico e para a colaboração entre pesquisadores de diferentes instituições ou países.
 
